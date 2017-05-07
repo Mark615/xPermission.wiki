@@ -1,5 +1,3 @@
-<h2>Permissions which are required:</h2>
-
 xperm.reload - reload xPermission
 
 xperm.op.me - for command [xperm op <player>]
