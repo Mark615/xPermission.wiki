@@ -1,8 +1,14 @@
+xperm.perm - for command access [xperm]
+
 xperm.reload - reload xPermission
 
 xperm.op.me - for command [xperm op <player>]
 
 xperm.op.other - for command [xperm op <player>]
+
+***
+
+xperm.rank - for command access [xrank]
 
 xperm.rank.set - for command [xperm rank <set, up, down>]
 
