@@ -1,10 +1,10 @@
 xperm.perm - for command access [xperm]
 
-xperm.reload - reload xPermission
+xperm.perm.reload - reload xPermission
 
-xperm.op.me - for command [xperm op <player>]
+xperm.per.op.me - for command [xperm op <player>]
 
-xperm.op.other - for command [xperm op <player>]
+xperm.perm.op.other - for command [xperm op <player>]
 
 ***
 
