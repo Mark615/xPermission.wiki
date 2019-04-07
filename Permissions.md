@@ -8,7 +8,7 @@ xperm.perm.op - for command [xperm op <player>]
 
 xperm.perm.op.me - to give your self OP permission [xperm op]
 
-xperm.perm.op.other - to give someone else OP permission [xperm op <player>]
+xperm.perm.op.other - to give someone else OP permission [xperm op < player >]
 
 ***
 
