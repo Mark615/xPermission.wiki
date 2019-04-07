@@ -14,6 +14,10 @@ xPermission work perfect together with:
 * fixes
 
 ## Help
-[Permissions](https://github.com/Mark615/xPermission/wiki/Permissions)
+[Permissions needed](https://github.com/Mark615/xPermission/wiki/Permissions)
 
-[Config](https://github.com/Mark615/xPermission/wiki/Config)
+[Config.yml](https://github.com/Mark615/xPermission/wiki/Config)
+
+[Permission.yml](https://github.com/Mark615/xPermission/wiki/Config)
+
+[Commands](https://github.com/Mark615/xPermission/wiki/Commands)
