@@ -1,0 +1,49 @@
+  permissions:                          -> main folder
+  groups:                               -> groups part
+    default:                            -> group named 'default'
+      prefix: '§e[newy] '               -> group prefix
+      suffix: §f                        -> group suffix
+      default: true                     -> is group default for players
+      inheriance: ''                    -> inheriance permissions from this group
+      rank: 0                           -> rank id from 0 to 100, 0 is the lowest group
+      upgrade: 0                        -> rank into this group after x hours ingame
+      permission:                       - permission part
+      - xsignin.login
+      - xsignin.change
+      - xsignin.reset
+      - xsignin.autorelog
+    member:                             -> group named 'member'
+      prefix: '§b[Member] '
+      suffix: §f
+      default: false
+      inheriance: default
+      rank: 1                           -> rank id from 0 to 100, 0 is the lowest group
+      upgrade: 120                      -> rank into this group after x hours ingame
+      permission:
+      - xchat.chat.color
+      - essentials.eco.loan
+      - essentials.getpos.other
+      - essentials.seen
+    admin:                             -> group named 'admin'
+      prefix: '§a[Admin] '
+      suffix: §f
+      default: false
+      inheriance: member
+      rank: 2                           -> rank id from 0 to 100, 0 is the lowest group
+      upgrade: 360                      -> rank into this group after x hours ingame
+      permission:
+      - minecraft.*
+      - bukkit.*
+      - essentials.skull.others
+      - essentials.hat
+      - essentials.time
+  2393f231-7058-4c2a-8e0d-0aca57de627c:         -> player uuid
+    name: Mark615                               -> player name
+    uuid: 2393f231-7058-4c2a-8e0d-0aca57de627c  -> player uuid
+    group: admin                                -> player group
+    op: false                                   -> is player op
+    firstLogin: 1493640249087                   -> first login timestamp
+    lastLogin: 1517595447863                    -> last login timestamp
+    gameTime: 23955361199                       -> ingame play time
+    permission:                                 -> player specific permissions
+    - '- xperm.rank.auto'
