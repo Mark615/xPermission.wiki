@@ -1,0 +1,6 @@
+  
+  first-join-message: true                            -> Welcome message when player joined the first time
+  rank:                                               
+    disable-count-afktime: false                      -> player afk time counts for the rank system
+  updatecheck: true                                   -> Check for plugin updated
+  apikey: 6929091b-3a91-4198-a3a3-b9b867c4f80d        -> Your API key for xCores
