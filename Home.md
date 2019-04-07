@@ -12,6 +12,7 @@ xPermission work perfect together with:
 
 ## Soon
 * fixes
+* full support trough ServerManager [spicycom.de](www.spicycom.de)
 
 ## Help
 [Permissions needed](https://github.com/Mark615/xPermission/wiki/Permissions)
