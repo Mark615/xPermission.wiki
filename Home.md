@@ -4,11 +4,11 @@ xPermission is a Minecraft plugin from xSeries.
 ## Support
 xPermission work perfect together with:
 
-[xApi](https://github.com/Mark615/xApi)
+[xCores](https://github.com/Mark615/xCores) - needed to manage your server trough spicycom.de
 
-[xChat](https://github.com/Mark615/xChat) - needed for maintenance function
+[xChat](https://github.com/Mark615/xChat)
 
-[xSignin](https://github.com/Mark615/xSignin) - needed for maintenance function
+[xSignin](https://github.com/Mark615/xSignin)
 
 ## Soon
 * fixes
